@@ -1,0 +1,85 @@
+hr {
+    height: 3px;
+    border: 1px solid black;
+    background-color: black;
+}
+
+a {
+   color: #0000ee;
+}
+
+a:hover {
+    color: #ff0000;
+
+    .menu-panel {
+    position: relative;
+    width: 600px;
+}
+
+.menu-panel img {
+    display: block;
+    width: 600px;
+    height: 150px;
+}
+
+.menu-panel::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 200px;
+    height: 150px;
+    border: 4px solid yellow;
+    box-sizing: border-box;
+    pointer-events: none;
+}
+
+.current-song::after {
+    left: 0;
+}
+
+.current-me::after {
+    left: 200px;
+}
+
+.current-angry::after {
+    left: 400px;
+
+}
+}
+
+body {
+    background-image: url("fondo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+@media screen and (max-width: 600px) {
+    img {
+        width: 100%;
+    }
+}
+   color: #795548;
+}
+
+.bakery-page img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 600px) {
+
+    .bakery-page img {
+        width: 250px;
+    }
+
+}
